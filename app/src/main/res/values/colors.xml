@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="storeBackground">#F4F1EA</color>
+    <color name="storeSurface">#FFFFFFFF</color>
+    <color name="storeSurfaceAlt">#E7DED0</color>
+    <color name="storeAccent">#C96C2D</color>
+    <color name="storeAccentDark">#7D4B23</color>
+    <color name="storeText">#2A241F</color>
+    <color name="storeTextMuted">#6F6254</color>
+    <color name="storeSuccess">#2E7D32</color>
+    <color name="storeDanger">#B23A2E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

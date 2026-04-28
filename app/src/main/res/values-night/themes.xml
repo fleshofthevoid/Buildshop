@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BuildStore" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/storeAccent</item>
+        <item name="colorSecondary">@color/storeAccentDark</item>
+        <item name="colorSurface">@color/storeSurface</item>
+        <item name="android:windowBackground">@color/storeBackground</item>
+        <item name="android:statusBarColor">@color/storeBackground</item>
+        <item name="android:navigationBarColor">@color/storeBackground</item>
+    </style>
+</resources>
